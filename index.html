@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Elektronik Jakarta | Panggilan ke Rumah</title>
+    <meta name="description" content="Jasa service elektronik panggilan ke rumah di Jakarta. mesin cuci, kompor tanam. Harga jujur, ada garansi.">
+    <meta name="keywords" content="service elektronik Jakarta, service mesin cuci, service kompor dll ">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔧</text></svg>">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,sans-serif}
+        :root{--biru:#0b5ed7;--biru-tua:#0a4cad;--hijau:#198754;--abu:#f8f9fa;--gelap:#212529}
+        body{line-height:1.6;color:var(--gelap)}
+        .container{max-width:1100px;margin:0 auto;padding:0 20px}
+        
+        /* Header */
+        header{background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08);position:sticky;top:0;z-index:99}
+        .nav-wrap{display:flex;justify-content:space-between;align-items:center;padding:15px 0}
+        .logo{font-size:22px;font-weight:700;color:var(--biru);text-decoration:none}
+        .logo span{color:var(--hijau)}
+        .nav-links{display:flex;gap:25px;list-style:none}
+        .nav-links a{text-decoration:none;color:var(--gelap);font-weight:500}
+        .nav-links a:hover{color:var(--biru)}
+        .wa-btn{background:var(--hijau);color:#fff !important;padding:8px 16px;border-radius:6px}
+        .wa-btn:hover{background:#157347}
+        
+        /* Hero */
+        .hero{background:linear-gradient(135deg,#eaf4fc 0%,#fff 100%);padding:70px 0}
+        .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+        .hero h1{font-size:42px;line-height:1.2;margin-bottom:20px;color:var(--biru)}
+        .hero p{font-size:18px;margin-bottom:25px;color:#555}
+        .hero-buttons{display:flex;gap:15px;flex-wrap:wrap}
+        .btn{padding:14px 28px;border-radius:8px;font-size:16px;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:.2s}
+        .btn-primary{background:var(--biru);color:#fff}
+        .btn-primary:hover{background:var(--biru-tua)}
+        .btn-success{background:var(--hijau);color:#fff}
+        .btn-success:hover{background:#157347}
+        .hero-img{background:var(--abu);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:120px;padding:60px;text-align:center}
+        
+        /* Layanan */
+        .section{padding:60px 0}
+        .section-title{text-align:center;font-size:32px;margin-bottom:45px;color:var(--biru)}
+        .services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+        .service-card{background:#fff;border-radius:10px;padding:25px;box-shadow:0 3px 10px rgba(0,0,0,.06);border-top:4px solid var(--biru);transition:.3s}
+        .service-card:hover{transform:translateY(-5px)}
+        .service-card h3{font-size:20px;margin-bottom:12px;color:var(--biru)}
+        .service-card .icon{font-size:40px;margin-bottom:15px}
+        
+        /* Keunggulan */
+        .bg-light{background:var(--abu)}
+        .features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px}
+        .feature-item{text-align:center;padding:20px}
+        .feature-item .icon{font-size:45px;margin-bottom:15px}
+        .feature-item h3{font-size:18px;margin-bottom:8px}
+        
+        /* Harga & Area */
+        .info-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+        .info-box{background:#fff;padding:30px;border-radius:10px;box-shadow:0 3px 10px rgba(0,0,0,.06)}
+        .info-box h3{font-size:22px;margin-bottom:18px;color:var(--biru)}
+        .info-box ul{list-style:none}
+        .info-box li{padding:8px 0;border-bottom:1px solid #eee}
+        .info-box li:last-child{border:none}
+        
+        /* Kontak */
+        .contact-box{background:linear-gradient(135deg,var(--biru) 0%,var(--biru-tua) 100%);color:#fff;text-align:center;padding:50px 30px;border-radius:12px}
+        .contact-box h2{font-size:28px;margin-bottom:15px}
+        .contact-box p{font-size:18px;margin-bottom:25px;opacity:.9}
+        .phone-big{font-size:28px;font-weight:700;margin-bottom:20px}
+        .phone-big a{color:#fff;text-decoration:none}
+        
+        /* Footer */
+        footer{background:var(--gelap);color:#aaa;text-align:center;padding:30px 0;font-size:14px}
+        footer p{margin-bottom:5px}
+        
+        /* Sticky WA di HP */
+        .wa-sticky{position:fixed;bottom:20px;right:20px;z-index:999;display:none}
+        .wa-sticky a{background:#25d366;color:#fff;padding:14px 20px;border-radius:50px;font-weight:600;text-decoration:none;box-shadow:0 4px 15px rgba(0,0,0,.2)}
+        
+        /* Responsive */
+        @media(max-width:768px){
+            .hero-grid{grid-template-columns:1fr}
+            .hero h1{font-size:30px}
+            .info-grid{grid-template-columns:1fr}
+            .nav-links{display:none}
+            .wa-sticky{display:block}
+            .wa-btn{display:none}
+        }
+    </style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <div class="container nav-wrap">
+        <a href="#" class="logo">🔧 Service<span>Elektro</span>Jakarta</a>
+        <ul class="nav-links">
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#layanan">Layanan</a></li>
+            <li><a href="#keunggulan">Keunggulan</a></li>
+            <li><a href="#harga">Biaya</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+            <li><a href="https://wa.me/6285692903378" class="wa-btn">📞 WhatsApp</a></li>
+        </ul>
+    </div>
+</header>
+
+<!-- Beranda -->
+<section class="hero" id="beranda">
+    <div class="container">
+        <div class="hero-grid">
+            <div>
+                <h1>Service Elektronik<br>Panggilan ke Rumah</h1>
+                <p>Teknisi datang ke rumah & kantor Anda di seluruh Jakarta. Perbaikan mesin cuci top loding, Mesin Cuci, kompor tanam, dispenser, dan peralatan elektronik lainnya. Harga jujur & ada garansi.</p>
+                <div class="hero-buttons">
+                    <a href="https://wa.me/6285692903378?text=Halo%2C%20saya%20butuh%20jasa%20service%20elektronik" class="btn btn-success">💬 WhatsApp Sekarang</a>
+                    <a href="tel:+6285692903378" class="btn btn-primary">📞 Telepon</a>
+                </div>
+            </div>
+            <div class="hero-img">
+                🔧🛠️<br>
+                <small style="font-size:18px">Teknisi Profesional</small>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Layanan -->
+<section class="section" id="layanan">
+    <div class="container">
+        <h2 class="section-title">🛠️ Layanan Kami</h2>
+            </div>
+            <div class="service-card">
+                <div class="icon">🫧</div>
+                <h3>Service Mesin Cuci</h3>
+                <p>Tidak berputar, bocor air, tidak memeras, tidak buang air.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">🔥</div>
+                <h3>Kompor Listrik</h3>
+                <p>Tidak panas, mati sebagian, tombol rusak, kabel terbakar.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">💧</div>
+                <h3>Dispenser</h3>
+                <p>Bocor air, tidak dingin/panas, lampu indikator bermasalah.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Keunggulan -->
+<section class="section bg-light" id="keunggulan">
+    <div class="container">
+        <h2 class="section-title">⭐ Kenapa Memilih Kami?</h2>
+        <div class="features-grid">
+            <div class="feature-item">
+                <div class="icon">👨‍🔧</div>
+                <h3>Teknisi Berpengalaman</h3>
+                <p>Profesional & terlatih menangani semua merk</p>
+            </div>
+            <div class="feature-item">
+                <div class="icon">💰</div>
+                <h3>Harga Transparan</h3>
+                <p>Harga diinfokan dulu sebelum dikerjakan</p>
+            </div>
+            <div class="feature-item">
+                <div class="icon">🏠</div>
+                <h3>Panggilan ke Rumah</h3>
+                <p>Teknisi datang langsung ke lokasi Anda</p>
+            </div>
+            <div class="feature-item">
+                <div class="icon">✅</div>
+                <h3>Garansi Layanan</h3>
+                <p>Tenang setelah perbaikan selesai</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Harga & Area -->
+<section class="section" id="harga">
+    <div class="container">
+        <h2 class="section-title">📋 Info Layanan</h2>
+        <div class="info-grid">
+            <div class="info-box">
+                <h3>💰 Estimasi Biaya</h3>
+                <ul>
+                    <li>🔍 Biaya pemeriksaan/jasa — <strong>Mulai Rp 165.000</strong></li>
+                    <li>🔧 Biaya servis sesuai jenis kerusakan</li>
+                    <li>📝 Harga diinfokan terlebih dahulu sebelum dikerjakan</li>
+                    <li>💡 Tidak ada biaya tersembunyi</li>
+                </ul>
+            </div>
+            <div class="info-box">
+                <h3>📍 Area Layanan</h3>
+                <ul>
+                    <li>✅ Jakarta Pusat</li>
+                    <li>✅ Jakarta Utara & Barat</li>
+                    <li>✅ Jakarta Selatan & Timur</li>
+                    <li>⏰ Jam: Senin–Sabtu 08.00–18.00</li>
+                    <li>💻 jam online: 24 jam</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Kontak -->
+<section class="section" id="kontak">
+    <div class="container">
+        <div class="contact-box">
+            <h2>📞 Butuh Bantuan? Langsung Hubungi Kami!</h2>
+            <p>Konsultasi gratis — jelaskan masalahnya, kami akan bantu</p>
+            <div class="phone-big">
+                <a href="tel:+6285692903378">📞 0856-9290-3378</a>
+            </div>
+            <p>Atau klik tombol WhatsApp di bawah untuk pesan langsung</p>
+            <a href="https://wa.me/6285692903378?text=Halo%2C%20saya%20butuh%20jasa%20service%20elektronik" class="btn btn-success" style="font-size:18px;padding:15px 35px">💬 WhatsApp Sekarang</a>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <p><strong>Service Elektronik Jakarta</strong> — Jasa Perbaikan Alat Elektronik Panggilan</p>
+        <p>📞 WhatsApp/Telepon: 0856-9290-3378 | 📍 Melayani seluruh Jakarta</p>
+        <p>Jam Operasional: Senin–Sabtu 08.00–18.00</p>
+        <p style="margin-top:15px">© 2026 ServiceElektroJakarta.my.id — Semua Hak Dilindungi</p>
+    </div>
+</footer>
+
+<!-- Tombol WA Sticky di HP -->
+<div class="wa-sticky">
+    <a href="https://wa.me/6285692903378?text=Halo%2C%20saya%20butuh%20jasa%20service%20elektronik">💬 Hubungi WA</a>
+</div>
+
+</body>
+</html>
